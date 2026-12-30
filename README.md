@@ -63,6 +63,9 @@ Explore selected public demonstrations of the software and concepts I develop wi
 - [**Engineering Notes**](https://github.com/Mojora-AI/.github/blob/main/docs/engineering.md) — conceptual AI system architectures, retrieval, transcription and evaluation.
 - [**Interactive AI architectures in 3D**](https://mojora.ai/wissen/ki-architekturen-3d) — visual exploration of how neural networks process information.
 
+- [**TunnelAI-Lab**](https://github.com/Mojora-AI/TunnelAI-Lab) — historical offline simulation and time-series research case study; no operational claims or released datasets.
+- [**Industrial Data Augmentation Lab**](https://github.com/Mojora-AI/Industrial-Data-Augmentation-Lab) — research notes on dataset preparation, provenance and evaluation; documentation only.
+
 ## Earlier programming experiments
 
 A few public projects from my early Python learning journey. These repositories preserve the original educational experiments; they are separate from the current Mojora AI product portfolio.
