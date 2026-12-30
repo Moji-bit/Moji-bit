@@ -51,6 +51,7 @@ Explore selected public demonstrations of the software and concepts I develop wi
 
 ## Selected work
 
+- [**AI Model Optimization Lab**](https://github.com/Moji-bit/AI-Model-Optimization-Lab) — an MIT-licensed educational React app with eight lessons, eight self-check questions, two interactive mathematical experiments, research sources and transparent third-party license notices.
 - [**Mojora AI software portfolio**](https://github.com/Mojora-AI/.github/blob/main/docs/portfolio.md) — applied AI products and development projects for businesses.
 - [**AI Learning & Research**](https://github.com/Mojora-AI/.github/blob/main/docs/ai-learning.md) — neural network architectures, mathematical foundations and learning exercises.
 - [**Engineering Notes**](https://github.com/Mojora-AI/.github/blob/main/docs/engineering.md) — conceptual AI system architectures, retrieval, transcription and evaluation.
