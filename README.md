@@ -31,6 +31,7 @@ My work spans AI-powered knowledge systems, business software, language processi
 | **Voltos** | Research and interactive learning in electrical engineering | [View project](https://mojora.ai/projekte/voltos) |
 | **Protokolle** | Meeting intelligence, speech recognition and structured documentation | [View project](https://mojora.ai/projekte/mojora-ai-protocol) |
 | **GriasDi** | Digital guest assistance and hospitality knowledge systems | [View project](https://mojora.ai/projekte/griasdi) |
+| **DataAgent** | Source-linked SFT dataset preparation, evidence checks and human review | [Technical documentation](https://github.com/Mojora-AI/DataAgent) |
 | **Generative Websites** | Adaptive website experiences and intelligent content discovery | [Explore concept](https://mojora.ai/it-dienstleistungen/webentwicklung) |
 
 **Current research and engineering interests:** reliable document retrieval and evaluation, local AI inference, speech-to-structured-information systems, and interactive visual explanations of modern neural network architectures.
