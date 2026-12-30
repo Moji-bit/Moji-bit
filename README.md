@@ -56,6 +56,17 @@ Explore selected public demonstrations of the software and concepts I develop wi
 - [**Engineering Notes**](https://github.com/Mojora-AI/.github/blob/main/docs/engineering.md) — conceptual AI system architectures, retrieval, transcription and evaluation.
 - [**Interactive AI architectures in 3D**](https://mojora.ai/wissen/ki-architekturen-3d) — visual exploration of how neural networks process information.
 
+## Earlier programming experiments
+
+A few public projects from my early Python learning journey. These repositories preserve the original educational experiments; they are separate from the current Mojora AI product portfolio.
+
+| Project | Learning focus |
+| --- | --- |
+| [Python Mini Projects](https://github.com/Moji-bit/Python_Projekte) | Seven exercises in Python fundamentals, validation and graphical interfaces |
+| [Moji Spelling Checker](https://github.com/Moji-bit/SpellingChecker) | Tkinter and statistical spelling correction |
+| [MojiTrans](https://github.com/Moji-bit/TranslationApp) | Multilingual GUI and external translation integration |
+| [Text-to-Speech concept](https://github.com/Moji-bit/TextToSpeech) | Early, incomplete speech-synthesis project |
+
 ## Connect
 
 [GitHub organization](https://github.com/Mojora-AI) · [LinkedIn – Mojora AI](https://www.linkedin.com/company/mojora.ai/) · [YouTube](https://www.youtube.com/@mojoraai) · [WhatsApp Business](https://wa.me/436703501337) · [mojora.ai](https://mojora.ai)
