@@ -37,6 +37,18 @@ My work spans AI-powered knowledge systems, business software, language processi
 
 This overview reflects public project information; individual features may be under development. The proprietary repositories remain private. For public product information and demonstrations, see the [Mojora AI organization](https://github.com/Mojora-AI).
 
+## Featured product demonstrations
+
+Explore selected public demonstrations of the software and concepts I develop with Mojora AI. The videos are in German; the project descriptions above are in English. Click a preview to watch on YouTube.
+
+| [**KI-Assistent**](https://youtu.be/RvRGMJqJMos) | [**DipiCloud**](https://youtu.be/nXH-L7PR0Pg) |
+| :---: | :---: |
+| [![KI-Assistent product demonstration](https://i.ytimg.com/vi/RvRGMJqJMos/hqdefault.jpg)](https://youtu.be/RvRGMJqJMos) | [![DipiCloud product demonstration](https://i.ytimg.com/vi/nXH-L7PR0Pg/hqdefault.jpg)](https://youtu.be/nXH-L7PR0Pg) |
+| [**GriasDi**](https://youtu.be/nWmudy8JyNY) | [**Generative Websites**](https://youtu.be/HOkibsGY1ec) |
+| [![GriasDi product demonstration](https://i.ytimg.com/vi/nWmudy8JyNY/hqdefault.jpg)](https://youtu.be/nWmudy8JyNY) | [![Generative Websites concept](https://i.ytimg.com/vi/HOkibsGY1ec/hqdefault.jpg)](https://youtu.be/HOkibsGY1ec) |
+
+[Explore the Mojora AI video channel](https://www.youtube.com/@mojoraai) · [Technical project documentation](https://github.com/Mojora-AI/.github/blob/main/docs/portfolio.md)
+
 ## Selected work
 
 - [**Mojora AI software portfolio**](https://github.com/Mojora-AI/.github/blob/main/docs/portfolio.md) — applied AI products and development projects for businesses.
