@@ -20,7 +20,7 @@ At Mojora AI, I turn these ideas into software for real-world workflows and inte
 
 ## Projects & ongoing development
 
-My work spans AI-powered knowledge systems, business software, language processing and interactive learning. These are public project overviews, not source-code releases.
+My work spans AI-powered knowledge systems, business software, language processing and interactive learning. These are public project overviews; selected educational and open-source projects also include reviewed source or patches.
 
 | Project | Focus | Project introduction |
 | --- | --- | --- |
@@ -34,6 +34,10 @@ My work spans AI-powered knowledge systems, business software, language processi
 | **DataAgent** | Source-linked SFT dataset preparation, evidence checks and human review | [Technical documentation](https://github.com/Mojora-AI/DataAgent) |
 | **Generative Websites** | Adaptive website experiences and intelligent content discovery | [Explore concept](https://mojora.ai/it-dienstleistungen/webentwicklung) |
 | **Mojora Web Experience (Legacy Edition)** | Historical bilingual web platform and architecture case study | [Case study](https://github.com/Mojora-AI/Mojora-Web-Experience) |
+| **Mojora File** | FileX-derived audited MIT source patch for storage integrity | [Project](https://github.com/Mojora-AI/Mojora-File) |
+| **Mojora Learn** | Interactive historical AI learning demo with local exercises | [Project](https://github.com/Mojora-AI/Mojora-Learn) |
+| **Mojora Code** | Historical coding-agent workbench architecture case study | [Project](https://github.com/Mojora-AI/Mojora-Code) |
+| **MailFlow** | Human-reviewed mail and document workflow case study | [Project](https://github.com/Mojora-AI/MailFlow) |
 
 **Current research and engineering interests:** reliable document retrieval and evaluation, local AI inference, speech-to-structured-information systems, and interactive visual explanations of modern neural network architectures.
 
