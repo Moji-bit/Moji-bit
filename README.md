@@ -33,6 +33,7 @@ My work spans AI-powered knowledge systems, business software, language processi
 | **GriasDi** | Digital guest assistance and hospitality knowledge systems | [View project](https://mojora.ai/projekte/griasdi) |
 | **DataAgent** | Source-linked SFT dataset preparation, evidence checks and human review | [Technical documentation](https://github.com/Mojora-AI/DataAgent) |
 | **Generative Websites** | Adaptive website experiences and intelligent content discovery | [Explore concept](https://mojora.ai/it-dienstleistungen/webentwicklung) |
+| **Mojora Web Experience (Legacy Edition)** | Historical bilingual web platform and architecture case study | [Case study](https://github.com/Mojora-AI/Mojora-Web-Experience) |
 
 **Current research and engineering interests:** reliable document retrieval and evaluation, local AI inference, speech-to-structured-information systems, and interactive visual explanations of modern neural network architectures.
 
