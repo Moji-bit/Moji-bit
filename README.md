@@ -18,6 +18,25 @@ At Mojora AI, I turn these ideas into software for real-world workflows and inte
 | Software Engineering | Product development, automation and practical system integration |
 | AI Education | Interactive 3D visualizations and accessible technical explanations |
 
+## Projects & ongoing development
+
+My work spans AI-powered knowledge systems, business software, language processing and interactive learning. These are public project overviews, not source-code releases.
+
+| Project | Focus | Project introduction |
+| --- | --- | --- |
+| **KI-Assistent** | AI-powered workspace for knowledge, email and tasks | [View project](https://mojora.ai/mojora-assistant) |
+| **DipiCloud** | Document intelligence and knowledge management, grounded retrieval and source references | [View project](https://mojora.ai/projekte/dipicloud) |
+| **zamm** | Business finance, document processing and structured financial workflows | [View project](https://mojora.ai/projekte/zamm) |
+| **Anbot** | Tender analysis, structured requirements, quotations and deadline management | [View project](https://mojora.ai/projekte/anbot) |
+| **Voltos** | Research and interactive learning in electrical engineering | [View project](https://mojora.ai/projekte/voltos) |
+| **Protokolle** | Meeting intelligence, speech recognition and structured documentation | [View project](https://mojora.ai/projekte/mojora-ai-protocol) |
+| **GriasDi** | Digital guest assistance and hospitality knowledge systems | [View project](https://mojora.ai/projekte/griasdi) |
+| **Generative Websites** | Adaptive website experiences and intelligent content discovery | [Explore concept](https://mojora.ai/it-dienstleistungen/webentwicklung) |
+
+**Current research and engineering interests:** reliable document retrieval and evaluation, local AI inference, speech-to-structured-information systems, and interactive visual explanations of modern neural network architectures.
+
+This overview reflects public project information; individual features may be under development. The proprietary repositories remain private. For public product information and demonstrations, see the [Mojora AI organization](https://github.com/Mojora-AI).
+
 ## Selected work
 
 - [**Mojora AI software portfolio**](https://github.com/Mojora-AI/.github/blob/main/docs/portfolio.md) — applied AI products and development projects for businesses.
@@ -27,6 +46,6 @@ At Mojora AI, I turn these ideas into software for real-world workflows and inte
 
 ## Connect
 
-[GitHub organization](https://github.com/Mojora-AI) · [LinkedIn – Mojora AI](https://www.linkedin.com/company/mojora.ai/) · [YouTube](https://www.youtube.com/@mojoraai) · [mojora.ai](https://mojora.ai)
+[GitHub organization](https://github.com/Mojora-AI) · [LinkedIn – Mojora AI](https://www.linkedin.com/company/mojora.ai/) · [YouTube](https://www.youtube.com/@mojoraai) · [WhatsApp Business](https://wa.me/436703501337) · [mojora.ai](https://mojora.ai)
 
 *Technology reveals its true value when it understands our world.*
