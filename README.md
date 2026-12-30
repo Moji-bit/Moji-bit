@@ -66,6 +66,8 @@ Explore selected public demonstrations of the software and concepts I develop wi
 - [**TunnelAI-Lab**](https://github.com/Mojora-AI/TunnelAI-Lab) — historical offline simulation and time-series research case study; no operational claims or released datasets.
 - [**Industrial Data Augmentation Lab**](https://github.com/Mojora-AI/Industrial-Data-Augmentation-Lab) — research notes on dataset preparation, provenance and evaluation; documentation only.
 
+- [**Satellite Image Classification Lab**](https://github.com/Moji-bit/Satellite-Image-Classification-Lab) — MIT-licensed independent CNN exercise with synthetic images, validation tests and real-data research plan; no satellite benchmark claim.
+
 ## Earlier programming experiments
 
 A few public projects from my early Python learning journey. These repositories preserve the original educational experiments; they are separate from the current Mojora AI product portfolio.
