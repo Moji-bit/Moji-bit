@@ -36,8 +36,8 @@ My work spans AI-powered knowledge systems, business software, language processi
 | **Mojora Web Experience (Legacy Edition)** | Historical bilingual web platform and architecture case study | [Case study](https://github.com/Mojora-AI/Mojora-Web-Experience) |
 | **Mojora File** | FileX-derived audited MIT source patch for storage integrity | [Project](https://github.com/Mojora-AI/Mojora-File) |
 | **Mojora Learn** | Interactive historical AI learning demo with local exercises | [Project](https://github.com/Mojora-AI/Mojora-Learn) |
-| **Mojora Code** | Historical coding-agent workbench architecture case study | [Project](https://github.com/Mojora-AI/Mojora-Code) |
-| **MailFlow** | Human-reviewed mail and document workflow case study | [Project](https://github.com/Mojora-AI/MailFlow) |
+| **Mojora Code** | Historical coding-agent workbench case study; MIT C# Planning Core reference | [Project](https://github.com/Mojora-AI/Mojora-Code) |
+| **MailFlow** | Human-reviewed mail/document workflow; MIT mock-only source reference | [Project](https://github.com/Mojora-AI/MailFlow) |
 
 **Current research and engineering interests:** reliable document retrieval and evaluation, local AI inference, speech-to-structured-information systems, and interactive visual explanations of modern neural network architectures.
 
